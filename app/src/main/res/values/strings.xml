@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">justaruler</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_in">in</string>
+    <string name="lock">Lock</string>
+    <string name="hold_to_unlock">Hold to unlock</string>
+    <string name="clear_line">Clear line</string>
+    <string name="cd_unit_cm">Switch to centimeters</string>
+    <string name="cd_unit_in">Switch to inches</string>
+    <string name="cd_clear_line">Clear measurement line</string>
+    <string name="cd_lock_button">Lock touch controls</string>
+    <string name="cd_unlock_button">Hold to unlock touch controls</string>
+</resources>

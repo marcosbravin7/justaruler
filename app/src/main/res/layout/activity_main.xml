@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <io.github.marcosbravin7.justaruler.RulerView
+        android:id="@+id/rulerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/controlsContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="20dp"
+        android:gravity="end"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/screenInfoText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:fontFamily="monospace"
+            android:textColor="#59FFFFFF"
+            android:textSize="11sp" />
+
+        <LinearLayout
+            android:id="@+id/unitTogglePill"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/unit_pill_bg"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="3dp">
+
+            <TextView
+                android:id="@+id/btnUnitCm"
+                android:layout_width="52dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/unit_segment_active_bg"
+                android:contentDescription="@string/cd_unit_cm"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:text="@string/unit_cm"
+                android:textColor="#E6FFFFFF"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnUnitIn"
+                android:layout_width="52dp"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/cd_unit_in"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:text="@string/unit_in"
+                android:textColor="#73FFFFFF"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnClearLine"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/unit_pill_bg"
+            android:contentDescription="@string/cd_clear_line"
+            android:fontFamily="sans-serif-medium"
+            android:paddingStart="14dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="8dp"
+            android:text="@string/clear_line"
+            android:textColor="#99FFFFFF"
+            android:textSize="12sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Consumes all screen touches while locked, sitting beneath HoldToUnlockButton -->
+    <View
+        android:id="@+id/touchLockShield"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone" />
+
+    <io.github.marcosbravin7.justaruler.HoldToUnlockButton
+        android:id="@+id/lockButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="28dp" />
+
+</FrameLayout>
